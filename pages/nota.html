@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nota Infografik Zakat | Pengembaraan Zakat</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* GAYA KHAS INFOGRAFIK UNTUK NOTA.HTML */
+        .info-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+        .badge-wajib { background: #e3f4e8; color: #184a31; border: 1.5px solid #2e7d47; }
+        .badge-sunat { background: #e6f1fc; color: #1b4a7d; border: 1.5px solid #2b6cb0; }
+        .badge-harus { background: #fff3c7; color: #6e480a; border: 1.5px solid #cfa041; }
+        .badge-makruh { background: #ffede2; color: #8a3a14; border: 1.5px solid #c05621; }
+        .badge-haram { background: #fce8e5; color: #7c2720; border: 1.5px solid #b83c32; }
+
+        .infografik-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            margin-top: 16px;
+        }
+
+        .infografik-card {
+            background: #fff;
+            border: 2px solid var(--perkamen-tepi);
+            border-top: 6px solid var(--kayu);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transisi);
+        }
+        .infografik-card:hover { transform: translateY(-4px); }
+        .infografik-card.hijau { border-top-color: #2e7d47; }
+        .infografik-card.biru  { border-top-color: #2b6cb0; }
+        .infografik-card.emas  { border-top-color: #cfa041; background: #fffdf4; }
+        .infografik-card.oren  { border-top-color: #c05621; }
+        .infografik-card.ungu  { border-top-color: #6b46c1; }
+        .infografik-card.merah { border-top-color: #b83260; }
+
+        .infografik-ikon {
+            width: 52px;
+            height: 52px;
+            display: grid;
+            place-items: center;
+            font-size: 1.7rem;
+            background: var(--perkamen);
+            border: 2px solid var(--perkamen-tepi);
+            border-radius: 14px;
+            margin-bottom: 12px;
+        }
+
+        .timeline-fitrah {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 12px;
+            margin-top: 16px;
+        }
+        .timeline-step {
+            background: #fff;
+            border: 2px solid var(--perkamen-tepi);
+            border-radius: var(--radius-md);
+            padding: 16px 14px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+        }
+        .timeline-step p {
+            font-size: 0.88rem;
+            color: var(--teks-sekunder);
+            margin-top: 6px;
+        }
+
+        .syarat-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 14px;
+        }
+        .syarat-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #fff;
+            border: 2px solid var(--emas);
+            color: var(--kayu-gelap);
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 8px 16px;
+            border-radius: 999px;
+        }
+        .syarat-pill span {
+            display: inline-grid;
+            place-items: center;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: var(--hijau);
+            color: #fff;
+            font-size: 0.78rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="web-layout">
+
+    <!-- 1. HEADER -->
+    <header class="web-header">
+        <span class="header-badge">Pendidikan Islam Tingkatan 3</span>
+        <h1>NOTA INFOGRAFIK ZAKAT</h1>
+        <p>Jom pelajari pengurusan dan jenis zakat secara visual, ringkas dan mudah diingat!</p>
+    </header>
+
+    <!-- 2. NAVIGATION MENU -->
+    <nav class="web-nav">
+        <a href="homepage.html">Utama</a>
+        <a href="info.html">Info Zakat</a>
+        <a href="nota.html" class="active">Nota Zakat</a>
+        <a href="pengiraan.html">Pengiraan Zakat</a>
+        <a href="mini-quiz.html">Mini Quiz</a>
+        <a href="video.html">Video Menarik</a>
+        <a href="storyline.html">Board Game</a>
+    </nav>
+
+    <!-- 3. KANDUNGAN UTAMA -->
+    <main class="learning-container" style="width: 100%; margin: 0;">
+
+        <section class="learning-intro" style="text-align: center;">
+            <h2>📖 Kandungan Pembelajaran</h2>
+            <p>Nota ini disusun berdasarkan sukatan Pendidikan Islam Tingkatan 3.</p>
+
+            <div class="nota-navigation" style="justify-content: center;">
+                <a href="#asas">1. Asas Zakat</a>
+                <a href="#asnaf">2. Golongan Asnaf</a>
+                <a href="#hikmah">3. Hikmah Zakat</a>
+                <a href="#fitrah">4. Zakat Fitrah</a>
+                <a href="#harta">5. Zakat Harta</a>
+            </div>
+        </section>
+
+        <!-- 1. ASAS ZAKAT -->
+        <section class="info-section" id="asas">
+            <h2>1. Maksud, Hukum dan Dalil Zakat</h2>
+
+            <div class="infografik-grid-3">
+                <article class="infografik-card hijau">
+                    <div class="infografik-ikon">📖</div>
+                    <h3>Maksud Zakat</h3>
+                    <p>
+                        Mengeluarkan sebahagian daripada harta tertentu untuk diberikan
+                        kepada golongan yang berhak menerimanya dengan syarat-syarat
+                        yang telah ditetapkan oleh syarak.
+                    </p>
+                </article>
+
+                <article class="infografik-card emas">
+                    <div class="infografik-ikon">⚖️</div>
+                    <h3>Hukum Zakat</h3>
+                    <span class="info-badge badge-wajib">Wajib</span>
+                    <p>Ditunaikan oleh orang Islam yang memenuhi syarat wajib zakat.</p>
+                </article>
+
+                <article class="infografik-card biru">
+                    <div class="infografik-ikon">📜</div>
+                    <h3>Dalil Zakat</h3>
+                    <p class="arabic-text" style="font-size: 1.5rem; padding: 8px 0;">وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ</p>
+                    <p><strong>Maksud:</strong> Dan dirikanlah solat serta keluarkanlah zakat.</p>
+                    <p class="source-note">Surah al-Baqarah, ayat 43</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 2. LAPAN GOLONGAN ASNAF -->
+        <section class="info-section" id="asnaf">
+            <h2>2. Lapan Golongan Asnaf</h2>
+            <p>Asnaf ialah golongan yang layak menerima zakat berdasarkan Surah at-Taubah, ayat 60.</p>
+
+            <div class="asnaf-grid">
+                <article class="learning-card">
+                    <span class="asnaf-number">01</span>
+                    <h3>Fakir</h3>
+                    <p>Orang yang tidak mempunyai harta yang mencukupi untuk keperluan dirinya seperti makan, minum, pakaian dan tempat tinggal.</p>
+                </article>
+
+                <article class="learning-card">
+                    <span class="asnaf-number">02</span>
+                    <h3>Miskin</h3>
+                    <p>Orang yang hanya mampu memperoleh sebahagian daripada keperluan hidupnya.</p>
+                </article>
+
+                <article class="learning-card">
+                    <span class="asnaf-number">03</span>
+                    <h3>Amil</h3>
+                    <p>Mereka yang dilantik oleh pemerintah untuk mengumpul dan mengagihkan zakat.</p>
+                </article>
+
+                <article class="learning-card">
+                    <span class="asnaf-number">04</span>
+                    <h3>Muallaf</h3>
+                    <p>Orang yang baru memeluk Islam.</p>
+                </article>
+
+                <article class="learning-card">
+                    <span class="asnaf-number">05</span>
+                    <h3>Hamba</h3>
+                    <p>Golongan hamba yang ingin membebaskan diri mereka.</p>
+                </article>
+
+                <article class="learning-card">
+                    <span class="asnaf-number">06</span>
+                    <h3>Orang yang berhutang</h3>
+                    <p>Orang yang dibebani hutang untuk keperluan asas diri serta tanggungannya dan tidak mampu membayarnya.</p>
+                </article>
+
+                <article class="learning-card">
+                    <span class="asnaf-number">07</span>
+                    <h3>Fisabilillah</h3>
+                    <p>Orang yang berjuang di jalan Allah SWT.</p>
+                </article>
+
+                <article class="learning-card">
+                    <span class="asnaf-number">08</span>
+                    <h3>Ibnu Sabil</h3>
+                    <p>Orang yang bermusafir dengan tujuan yang diharuskan syarak, kemudian terputus perbelanjaan.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. HIKMAH PENSYARIATAN ZAKAT -->
+        <section class="info-section" id="hikmah">
+            <h2>3. Hikmah Pensyariatan Zakat</h2>
+
+            <div class="infografik-grid-3">
+                <article class="infografik-card hijau">
+                    <div class="infografik-ikon">🤝</div>
+                    <h3>Terhadap Pemberi</h3>
+                    <ul style="padding-left: 18px; margin-top: 8px;">
+                        <li>Mendidik jiwa supaya pemurah serta menjauhi sifat bakhil.</li>
+                        <li>Melahirkan sifat taat kepada perintah Allah SWT.</li>
+                        <li>Mendapat keredaan Allah SWT.</li>
+                    </ul>
+                </article>
+
+                <article class="infografik-card biru">
+                    <div class="infografik-ikon">🤲</div>
+                    <h3>Terhadap Penerima</h3>
+                    <ul style="padding-left: 18px; margin-top: 8px;">
+                        <li>Membersihkan hati daripada hasad dengki dan iri hati.</li>
+                        <li>Meringankan beban orang yang berhutang.</li>
+                        <li>Meningkatkan keyakinan muallaf terhadap Islam.</li>
+                    </ul>
+                </article>
+
+                <article class="infografik-card emas">
+                    <div class="infografik-ikon">🏘️</div>
+                    <h3>Terhadap Masyarakat</h3>
+                    <ul style="padding-left: 18px; margin-top: 8px;">
+                        <li>Mengeratkan ikatan persaudaraan dan kasih sayang.</li>
+                        <li>Merapatkan jurang perbezaan antara golongan kaya dengan golongan miskin.</li>
+                        <li>Saling membantu antara satu sama lain.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. ZAKAT FITRAH -->
+        <section class="info-section" id="fitrah">
+            <h2>4. Zakat Fitrah</h2>
+
+            <div class="infografik-grid-3">
+                <article class="infografik-card hijau">
+                    <h3>Maksud Zakat Fitrah</h3>
+                    <p>
+                        Mengeluarkan harta tertentu bagi setiap orang yang mukalaf
+                        dan orang yang di bawah tanggungannya dengan syarat-syarat
+                        serta tempoh masa yang telah ditetapkan oleh syarak.
+                    </p>
+                </article>
+
+                <article class="infografik-card emas">
+                    <h3>Hukum &amp; Kadar</h3>
+                    <span class="info-badge badge-wajib">Wajib</span>
+                    <p>Apabila memenuhi syarat wajib zakat fitrah.</p>
+                    <div class="rate-highlight" style="margin-top: 10px;">
+                        <strong>1 gantang Baghdad = 2.7 kg beras</strong>
+                    </div>
+                </article>
+
+                <article class="infografik-card biru">
+                    <h3>Syarat Wajib Zakat Fitrah</h3>
+                    <ol style="padding-left: 20px; margin-top: 6px;">
+                        <li>Islam.</li>
+                        <li>Hidup pada akhir bulan Ramadan dan awal bulan Syawal.</li>
+                        <li>Mempunyai harta melebihi keperluan makan dan minum untuk diri serta tanggungan pada malam dan siang hari raya.</li>
+                    </ol>
+                </article>
+            </div>
+
+            <article class="note-topic">
+                <h3>⏰ Waktu Mengeluarkan Zakat Fitrah</h3>
+                <div class="timeline-fitrah">
+                    <div class="timeline-step">
+                        <span class="info-badge badge-harus">Harus</span>
+                        <p>Sepanjang bulan Ramadan.</p>
+                    </div>
+                    <div class="timeline-step">
+                        <span class="info-badge badge-wajib">Wajib</span>
+                        <p>Selepas terbenam matahari pada hari terakhir Ramadan.</p>
+                    </div>
+                    <div class="timeline-step">
+                        <span class="info-badge badge-sunat">Sunat</span>
+                        <p>Sebelum solat Hari Raya Aidilfitri.</p>
+                    </div>
+                    <div class="timeline-step">
+                        <span class="info-badge badge-makruh">Makruh</span>
+                        <p>Selepas solat Hari Raya Aidilfitri sehingga terbenam matahari 1 Syawal.</p>
+                    </div>
+                    <div class="timeline-step">
+                        <span class="info-badge badge-haram">Haram</span>
+                        <p>Selepas terbenam matahari pada hari pertama Hari Raya Aidilfitri.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- 5. ZAKAT HARTA -->
+        <section class="info-section" id="harta">
+            <h2>5. Zakat Harta</h2>
+
+            <article class="note-topic">
+                <h3>Maksud &amp; Syarat Wajib Zakat Harta</h3>
+                <p>Zakat yang dikenakan terhadap harta tertentu apabila memenuhi syarat wajib zakat:</p>
+                <div class="syarat-pills">
+                    <div class="syarat-pill"><span>1</span> Islam</div>
+                    <div class="syarat-pill"><span>2</span> Merdeka</div>
+                    <div class="syarat-pill"><span>3</span> Sempurna milik</div>
+                    <div class="syarat-pill"><span>4</span> Cukup nisab</div>
+                    <div class="syarat-pill"><span>5</span> Cukup haul</div>
+                </div>
+                <p class="source-note" style="margin-top: 12px;">
+                    Nota: Zakat tanaman dan buah-buahan serta zakat galian dan rikaz tidak disyaratkan cukup haul.
+                </p>
+            </article>
+
+            <h3 style="margin: 22px 0 8px; color: var(--kayu);">Jenis-Jenis Zakat Harta</h3>
+            <div class="infografik-grid-3">
+                <div class="infografik-card hijau">
+                    <div class="infografik-ikon">🌾</div>
+                    <h3>1. Tanaman dan Buah-buahan</h3>
+                    <p>Hasil tanaman makanan asasi yang boleh disimpan dan tidak mudah rosak.</p>
+                    <p><strong>Contoh:</strong> Padi, gandum, barli, jagung, kurma dan anggur kering.</p>
+                    <p><strong>Nisab:</strong> 5 awsuq (363 gantang Malaysia / 1,300 kg).</p>
+                    <p><strong>Kadar:</strong></p>
+                    <ul style="padding-left: 18px;">
+                        <li>10% – Air hujan atau aliran sungai.</li>
+                        <li>5% – Jentera, tenaga manusia &amp; kos tinggi.</li>
+                    </ul>
+                </div>
+
+                <div class="infografik-card oren">
+                    <div class="infografik-ikon">🐄</div>
+                    <h3>2. Haiwan Ternakan</h3>
+                    <p>Melibatkan unta, lembu, kerbau, kambing dan biri-biri.</p>
+                    <p><strong>Antara syarat:</strong></p>
+                    <ul style="padding-left: 18px;">
+                        <li>Dipelihara di padang ragut terbuka.</li>
+                        <li>Bukan digunakan untuk bekerja (membajak, memikul barang, mengambil air).</li>
+                    </ul>
+                    <p>Nisab dan kadar berbeza mengikut jenis serta bilangan haiwan.</p>
+                </div>
+
+                <div class="infografik-card emas">
+                    <div class="infografik-ikon">💰</div>
+                    <h3>3. Emas, Perak dan Mata Wang</h3>
+                    <p>Dikenakan apabila cukup syarat.</p>
+                    <p><strong>Nisab emas:</strong> 20 mithqal (85 gram).</p>
+                    <p><strong>Nisab perak:</strong> 200 dirham (595 gram).</p>
+                    <p><strong>Nisab mata wang:</strong> Nilai 85 gram emas.</p>
+                    <p><strong>Kadar:</strong> 2.5%.</p>
+                </div>
+
+                <div class="infografik-card biru">
+                    <div class="infografik-ikon">🏪</div>
+                    <h3>4. Perniagaan</h3>
+                    <p>Daripada harta perniagaan (barangan atau perkhidmatan).</p>
+                    <p><strong>Nisab:</strong> Nilai 85 gram emas &bull; <strong>Kadar:</strong> 2.5%.</p>
+                    <ul style="padding-left: 18px; margin-top: 6px;">
+                        <li>Niat menjalankan perniagaan.</li>
+                        <li>Harta yang halal &amp; boleh menjana pendapatan.</li>
+                        <li>Diperoleh melalui pembelian/pertukaran aset (jual beli/sewa).</li>
+                        <li>Bukan untuk kegunaan peribadi.</li>
+                    </ul>
+                </div>
+
+                <div class="infografik-card ungu">
+                    <div class="infografik-ikon">👔</div>
+                    <h3>5. Pendapatan</h3>
+                    <p>Dikenakan terhadap hasil usaha yang baik.</p>
+                    <p><strong>Contoh:</strong> Upah, gaji, bonus, elaun dan komisen.</p>
+                    <p><strong>Nisab:</strong> Nilai 85 gram emas.</p>
+                    <p><strong>Kadar:</strong> 2.5%.</p>
+                </div>
+
+                <div class="infografik-card merah">
+                    <div class="infografik-ikon">⛏️</div>
+                    <h3>6. Galian dan Rikaz</h3>
+                    <p><strong>Galian:</strong> Logam/bahan dari bumi (emas, perak, bijih timah, petroleum, mineral).</p>
+                    <p><strong>Rikaz:</strong> Harta yang tertanam di dalam tanah.</p>
+                    <p><strong>Nisab:</strong> 85 gram emas.</p>
+                    <p><strong>Kadar galian:</strong> 2.5% &bull; <strong>Kadar rikaz:</strong> 20% (1/5).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER AKSI -->
+        <section class="learning-footer">
+            <h2>Tahniah! 🎉</h2>
+            <p>Anda telah selesai membaca nota asas pengurusan dan jenis zakat.</p>
+            <a href="pengiraan.html" class="learning-button">Teruskan ke Pengiraan Zakat →</a>
+            <br><br>
+            <a href="homepage.html" class="back-button" style="color: var(--kayu-gelap);">← Kembali ke Menu Utama</a>
+        </section>
+
+    </main>
+
+    <!-- 4. FOOTER -->
+    <footer class="web-footer">
+        <p>&copy; 2026 Pengembaraan Zakat &bull; Portal Pembelajaran Interaktif</p>
+    </footer>
+
+</div>
+
+</body>
+</html>

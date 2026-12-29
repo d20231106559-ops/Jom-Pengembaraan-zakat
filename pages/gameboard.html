@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papan Permainan | Pengembaraan Zakat</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
+        <a href="homepage.html" style="
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 999px;
+            border: 2px solid #184a31;
+            background: #ffffff;
+            color: #184a31;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 0.9rem;
+        ">
+            ← Kembali ke Homepage
+        </a>
+
+        <a href="ending.html" style="
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 999px;
+            border: none;
+            background: #b91c1c;
+            color: #ffffff;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 0.9rem;
+        ">
+            ⏹️ Tamat & Lihat Keputusan
+        </a>
+    </div>
+
+    <main class="game-container">
+        <h1>🕌 Pengembaraan Zakat</h1>
+        <p class="game-subtitle">Teruskan pengembaraanmu dari Tadika hingga ke Tanah Suci Makkah!</p>
+
+        <section class="turn-card">
+            <h2>Giliran Pemain</h2>
+            <p id="pemain-semasa">Memuatkan pemain...</p>
+            <button type="button" onclick="pemainSeterusnya()">
+                Pemain Seterusnya →
+            </button>
+        </section>
+
+        <section class="board-section">
+            <h2>Papan Pengembaraan</h2>
+            <img
+                src="../images/board-game.png"
+                alt="Papan permainan Pengembaraan Zakat"
+                class="game-board-image"
+            >
+        </section>
+
+        <section class="code-card">
+            <h2>Masukkan Nombor Petak (1 – 29)</h2>
+            <p>Selepas membaling dadu fizikal, masukkan nombor petak tempat buah pemain berhenti. Sistem akan menggerakkan pemain dan merekod sejarah secara automatik!</p>
+
+            <input
+                type="number"
+                id="kod-petak"
+                min="1"
+                max="29"
+                placeholder="Contoh: 2, 5, 10..."
+            >
+
+            <button type="button" onclick="bukaCabaran()">
+                MULA CABARAN →
+            </button>
+
+            <p id="mesej-kod"></p>
+        </section>
+
+        <section class="players-card">
+            <h2>Senarai Pemain</h2>
+            <div id="senarai-pemain"></div>
+        </section>
+    </main>
+
+    <!-- KEMAJUAN PENGEMBARAAN -->
+    <section class="progress-card">
+        <h2>🏆 Kemajuan Pengembaraan</h2>
+        <div id="rekod-kemajuan"></div>
+    </section>
+
+    <!-- STATISTIK KUMPULAN -->
+    <section class="progress-card">
+        <h2>📊 Statistik Kumpulan</h2>
+        <div id="statistik-kumpulan"></div>
+    </section>
+
+    <!-- LENCANA PENCAPAIAN -->
+    <section class="progress-card">
+        <h2>🏅 Lencana Pencapaian</h2>
+        <div id="lencana-pemain"></div>
+    </section>
+
+    <!-- SEJARAH PERGERAKAN -->
+    <section class="progress-card">
+        <h2>📜 Sejarah Pengembaraan</h2>
+        <div id="sejarah-pengembaraan"></div>
+    </section>
+
+    <script src="../gameboard.js"></script>
+</body>
+</html>

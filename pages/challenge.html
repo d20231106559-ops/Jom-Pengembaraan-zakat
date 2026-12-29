@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabaran Pengembaraan Zakat</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<div class="challenge-container">
+
+    <header class="challenge-top" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+            <a href="gameboard.html" class="challenge-back">← Kembali ke Board Game</a>
+            <button type="button" onclick="if(confirm('Kembali ke Homepage? Rekod permainan semasa masih disimpan.')) window.location.href='homepage.html';" style="
+                padding: 8px 16px;
+                border-radius: 999px;
+                border: 2px solid #184a31;
+                background: #ffffff;
+                color: #184a31;
+                font-weight: bold;
+                cursor: pointer;
+                font-size: 0.9rem;
+            ">
+                🏠 Homepage
+            </button>
+        </div>
+        <div class="challenge-logo">🕌 PENGEMBARAAN ZAKAT</div>
+    </header>
+
+    <section class="challenge-player">
+        <div>
+            <span>PENGEMBARA</span>
+            <h2 id="namaPemain">Pengembara</h2>
+        </div>
+        <div class="challenge-code">
+            <span>BATU SEMASA</span>
+            <strong id="kodCabaran">Batu 1</strong>
+
+            <button id="audioButton" onclick="toggleAudio()">
+                🔊 Aktifkan Audio
+            </button>
+        </div>
+    </section>
+
+    <!-- PAPARAN CERITA -->
+    <section id="storyScreen" class="challenge-panel">
+
+        <div class="challenge-scene">
+            <div id="watakIcon" class="challenge-character">👩‍🏫</div>
+            <span id="watakLabel" class="character-label">Cikgu</span>
+            <h2 id="tajukCerita">Misi Bermula!</h2>
+            <p id="dialogCerita"></p>
+        </div>
+
+        <div class="challenge-story-note">
+            📜 <span id="notaCerita">Bersedia untuk menghadapi cabaran!</span>
+        </div>
+
+        <button class="challenge-main-button" onclick="mulaCabaran()">
+            TERUSKAN MISI ➜
+        </button>
+
+    </section>
+
+    <!-- PAPARAN SOALAN -->
+    <section id="questionScreen" class="challenge-panel" hidden>
+
+        <div class="question-heading">
+            <span id="tahapSoalan" class="question-level">C1 - Mengingat</span>
+            <span id="formatSoalan" class="question-format">Objektif A–D</span>
+        </div>
+
+        <div class="question-progress">
+            <div id="questionProgress"></div>
+        </div>
+
+        <div class="question-story">
+            <div id="ikonMusuh" class="question-character">👩‍🏫</div>
+            <div>
+                <strong id="namaWatakSoalan">Cikgu Ahmad & Ustazah</strong>
+                <p id="dialogWatakSoalan"></p>
+            </div>
+        </div>
+
+        <div class="question-content">
+            <span id="nomborSoalan" class="question-number">BATU 1 / 29</span>
+            <h2 id="teksSoalan"></h2>
+            <p id="arahanSoalan" class="question-instruction"></p>
+            <div id="pilihanJawapan" class="question-options"></div>
+        </div>
+
+        <button id="buttonJawab" class="challenge-main-button"
+                onclick="semakJawapan()">
+            HANTAR JAWAPAN
+        </button>
+
+    </section>
+
+    <!-- PAPARAN KEPUTUSAN -->
+    <section id="resultScreen" class="challenge-panel" hidden>
+
+        <div id="resultIcon" class="result-character">🌟</div>
+        <h2 id="resultTitle">Tahniah!</h2>
+        <p id="resultMessage"></p>
+
+        <div class="result-reward">
+            <div>
+                <span>MATA</span>
+                <strong id="resultPoints">+10</strong>
+            </div>
+            <div>
+                <span>WANG SIMULASI</span>
+                <strong id="resultMoney">RM100</strong>
+            </div>
+        </div>
+
+        <div class="result-explanation">
+            <h3>📚 Penerangan</h3>
+            <p id="resultExplanation"></p>
+        </div>
+
+        <div id="penaltyMessage" class="penalty-message" hidden></div>
+
+        <button class="challenge-main-button"
+                onclick="kembaliKeBoard()">
+            KEMBALI KE PENGEMBARAAN 🗺️
+        </button>
+
+    </section>
+
+    <footer class="challenge-footer">
+        PENGEMBARAAN ZAKAT · DARI TADIKA KE TANAH SUCI 🌙
+    </footer>
+
+</div>
+
+<script src="../challenge.js"></script>
+</body>
+</html>

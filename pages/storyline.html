@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengembaraan Zakat - Perjalanan Hidup</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Kemasan tambahan khas untuk gambar watak & komik */
+        .storyline-comic-container {
+            background: #fffaf0;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            border: 2px solid #e0d5bd;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .storyline-comic-img {
+            width: 100%;
+            max-width: 1000px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+            border: 4px solid #184a31;
+            display: block;
+            margin: 14px auto 0;
+        }
+        .character-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .character-card {
+            position: relative;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .character-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+        }
+        .char-img-box {
+            width: 140px;
+            height: 140px;
+            border-radius: 16px;
+            overflow: hidden;
+            margin: 0 auto 14px;
+            background: #fffaf0;
+            border: 4px solid currentColor;
+            padding: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.2rem;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.14);
+        }
+        .char-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            border-radius: 10px;
+        }
+        .voice-btn {
+            margin-top: auto;
+            padding: 8px 16px;
+            border-radius: 999px;
+            border: none;
+            background: #184a31;
+            color: #ffffff;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.15s;
+        }
+        .voice-btn:hover {
+            background: #236b47;
+            transform: scale(1.04);
+        }
+        .bakhil-card .voice-btn {
+            background: #9b1c1c;
+        }
+        .bakhil-card .voice-btn:hover {
+            background: #b91c1c;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="story-container">
+
+    <a href="homepage.html" class="story-back">
+        ← Kembali ke Homepage
+    </a>
+
+    <header class="story-hero" style="padding-bottom: 20px;">
+        <div class="story-magic">✨ 🕌 ✨</div>
+        <span class="story-label">PERJALANAN 29 LANGKAH</span>
+
+        <h1>PENGEMBARAAN<br>ZAKAT</h1>
+
+        <p>
+            Sebuah perjalanan hidup dari zaman Tadika hingga ke Tempat Kerja
+            untuk mengumpul ilmu, menewaskan sifat bakhil dan menuju ke Tanah Suci Makkah.
+        </p>
+
+        <div class="story-start-icon" style="font-size: 2.5rem; margin-top: 10px;">🗺️</div>
+    </header>
+
+    <!-- GANTIAN VISUAL KOMIK ANIMASI (GANTI TEKS BERJELA-JELA SEBELUM INI) -->
+    <section class="storyline-comic-container">
+        <h2 style="color: #184a31; margin-bottom: 4px; display: flex; align-items: center; justify-content: center; gap: 8px;">
+            📜 Kisah Bermula...
+        </h2>
+        <p style="opacity: 0.85; max-width: 650px; margin: 0 auto 10px; font-size: 0.95rem;">
+            Mari ikuti pengembaraan 4 zon kehidupan dari Tadika hingga ke Tanah Suci Makkah!
+        </p>
+        
+        <img src="../images/komikzakat.jpeg" alt="Komik Pengembaraan Zakat" class="storyline-comic-img" onerror="this.alt='[Gambar Komik Pengembaraan Zakat]'">
+    </section>
+
+    <section class="story-mission">
+        <h2>🧭 4 Zon Perjalanan</h2>
+
+        <p>
+            Harungi setiap fasa kehidupan dengan bijak dan amalkan ilmu zakat
+            dalam situasi harian yang sebenar.
+        </p>
+
+        <div class="mission-list">
+            <div>🧸 <strong>Cabaran 1–14 · Zon Tadika & Sekolah:</strong> Asas Zakat & Zakat Fitrah & 8 Golongan Asnaf.</div>
+            <div>🎓 <strong>Cabaran 15–21 · Zon Universiti:</strong> Syarat, Nisab, Haul, Tanaman & Ternakan.</div>
+            <div>💼 <strong>Cabaran 22–28 · Zon Tempat Kerja:</strong> Emas, Pendapatan, Perniagaan & Rikaz.</div>
+            <div>🕋 <strong>Cabaran 29 · Keputusan Akhir:</strong> Jika cukup wang dapat tunai Umrah, jika tidak dapat belajar lebih dalam pasal Zakat!</div>
+        </div>
+    </section>
+
+    <section class="story-characters">
+        <h2>👥 Kenali Watak-Watak</h2>
+        <p style="text-align:center; margin-top:-8px; opacity:0.85;">
+            Tekan butang <strong>🔊 Dengar Suara</strong> pada setiap watak untuk mendengar sapaan mereka!
+        </p>
+
+        <div class="character-grid">
+
+            <!-- WATAK 1: CIKGU AHMAD -->
+            <div class="character-card guru-card">
+                <div class="char-img-box" style="color:#1b6e44;">
+                    <img src="../images/cikgu.jpg" alt="Cikgu Ahmad"
+                         onerror="this.parentElement.textContent='👨‍🏫'">
+                </div>
+                <h3>Cikgu Ahmad</h3>
+                <span class="character-role">Zon Tadika & Sekolah</span>
+                <p>
+                    Membimbing kamu sejak kecil tentang maksud zakat, zakat fitrah,
+                    8 golongan asnaf dan hikmah berzakat kepada masyarakat.
+                </p>
+                <button type="button" class="voice-btn"
+                        onclick="suaraWatak('cikgu')">
+                    🔊 Dengar Suara
+                </button>
+            </div>
+
+            <!-- WATAK 2: DR. NUR (PENSYARAH) -->
+            <div class="character-card villain-card" style="border-color:#1e40af;">
+                <div class="char-img-box" style="color:#1e40af;">
+                    <img src="../images/pensyarah.jpg" alt="Dr. Nur"
+                         onerror="this.parentElement.textContent='👩‍🏫'">
+                </div>
+                <h3>Dr. Nur</h3>
+                <span class="character-role">Zon Universiti</span>
+                <p>
+                    Membawa kamu memahami syarat wajib, nisab, haul serta membuat
+                    kajian lapangan tentang zakat tanaman dan ternakan.
+                </p>
+                <button type="button" class="voice-btn" style="background:#1e40af;"
+                        onclick="suaraWatak('pensyarah')">
+                    🔊 Dengar Suara
+                </button>
+            </div>
+
+            <!-- WATAK 3: ENCIK ISMAIL (AMIL) -->
+            <div class="character-card king-card">
+                <div class="char-img-box" style="color:#9a6700;">
+                    <img src="../images/amil.jpg" alt="Encik Ismail"
+                         onerror="this.parentElement.textContent='👨‍💼'">
+                </div>
+                <h3>Encik Ismail</h3>
+                <span class="character-role">Zon Tempat Kerja</span>
+                <p>
+                    Membantu kamu menguruskan zakat pendapatan, emas, perniagaan,
+                    galian dan rikaz dengan amanah sebelum berangkat ke Makkah.
+                </p>
+                <button type="button" class="voice-btn" style="background:#9a6700;"
+                        onclick="suaraWatak('amil')">
+                    🔊 Dengar Suara
+                </button>
+            </div>
+
+            <!-- WATAK 4: SI BAKHIL (JAHAT) -->
+            <div class="character-card bakhil-card" style="border-color:#9b1c1c;">
+                <div class="char-img-box" style="color:#9b1c1c;">
+                    <img src="../images/si-bakhil.jpg" alt="Si Bakhil"
+                         onerror="this.parentElement.textContent='😈'">
+                </div>
+                <h3>Si Bakhil</h3>
+                <span class="character-role">Penggoda Sifat Kedekut</span>
+                <p>
+                    Suka muncul di mana-mana zon untuk menghasut kamu menyimpan harta
+                    sendiri, mengelirukan fakta asnaf dan melengah-lengahkan zakat.
+                </p>
+                <button type="button" class="voice-btn"
+                        onclick="suaraWatak('bakhil')">
+                    🔊 Dengar Suara
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+   <section class="story-rules">
+        <h2>🎲 Peraturan Pengembaraan</h2>
+
+        <div class="rule-item">
+            <span>🎲</span>
+            <p>Baling dadu fizikal dan masukkan nombor petak (1–29) di papan kawalan — kedudukan dan sejarah akan dikemas kini secara automatik.</p>
+        </div>
+
+        <div class="rule-item">
+            <span>🟢</span>
+            <p>Jawapan betul: Dapat mata dan wang simulasi (RM) sebagai bekalan ke Makkah.</p>
+        </div>
+
+        <div class="rule-item">
+            <span>🔴</span>
+            <p>Jawapan salah: Auto undur <strong>2 langkah</strong> ke belakang.</p>
+        </div>
+
+        <div class="rule-item">
+            <span>🤝</span>
+            <p>Boleh berbincang secara sihat, tetapi setiap pemain mesti menjawab cabaran pada giliran sendiri.</p>
+        </div>
+
+        <div class="rule-item">
+            <span>🕋</span>
+            <p>Pemain yang berjaya melepasi Cabaran 29 akan menamatkan perjalanan dan diraikan di halaman penamat (Umrah)!</p>
+        </div>
+    </section>
+
+    <section class="story-ending-intro">
+        <div class="story-ending-icon">🕋</div>
+        <h2>Adakah Kamu Bersedia?</h2>
+        <p>
+            29 cabaran menanti dari Tadika hingga ke Tempat Kerja.
+            Kumpulkan ilmu, elakkan bisikan Si Bakhil dan capai destinasi ke Tanah Suci!
+        </p>
+
+        <button onclick="window.location.href='register.html'"
+                class="story-start-button">
+            MULAKAN PENGEMBARAAN ⚔️
+        </button>
+    </section>
+
+    <footer class="story-footer">
+        PENGEMBARAAN ZAKAT · DARI TADIKA KE TANAH SUCI 🌙
+    </footer>
+
+</div>
+
+<script>
+    let audioSemasa = null;
+
+    function hentiSuara() {
+        if (audioSemasa) {
+            audioSemasa.pause();
+            audioSemasa.currentTime = 0;
+            audioSemasa = null;
+        }
+    }
+
+    function suaraWatak(watak) {
+        hentiSuara();
+
+        const failAudio = {
+            cikgu:     "../audio/cikguahmad.mp3",
+            pensyarah: "../audio/drnur.mp3",
+            amil:      "../audio/encikismail.mp3",
+            bakhil:    "../audio/sibakhil.mp3"
+        };
+
+        if (failAudio[watak]) {
+            audioSemasa = new Audio(failAudio[watak]);
+            audioSemasa.play().catch(err => {
+                console.log("Ralat mainkan audio:", failAudio[watak], err);
+                alert("Fail audio tidak dijumpai: " + failAudio[watak]);
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

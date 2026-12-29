@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengiraan Zakat | Pengembaraan Zakat</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<main class="learning-container">
+
+    <header class="learning-header">
+        <a href="homepage.html" class="back-button">← Kembali ke Menu Utama</a>
+        <p class="learning-label">PENDIDIKAN ISLAM TINGKATAN 3</p>
+        <h1>Kalkulator Zakat</h1>
+        <p>Jom cuba kira jumlah zakat yang perlu dibayar dengan mudah!</p>
+    </header>
+
+    <section class="learning-intro">
+        <h2>🧮 Cara Menggunakan Kalkulator</h2>
+        <ol>
+            <li>Pilih jenis zakat.</li>
+            <li>Masukkan nilai atau kuantiti yang diperlukan.</li>
+            <li>Tekan butang Kira Zakat.</li>
+            <li>Lihat hasil pengiraan yang dipaparkan.</li>
+        </ol>
+    </section>
+
+    <section class="calculator-card">
+
+        <h2>Pengiraan Zakat</h2>
+
+        <label for="jenisZakat">Pilih jenis zakat:</label>
+        <select id="jenisZakat" onchange="kemaskiniPilihan()">
+            <option value="fitrah">Zakat Fitrah</option>
+            <option value="tanaman">Zakat Tanaman dan Buah-buahan</option>
+            <option value="emas">Zakat Emas</option>
+            <option value="perak">Zakat Perak</option>
+            <option value="matawang">Zakat Mata Wang</option>
+            <option value="perniagaan">Zakat Perniagaan</option>
+            <option value="pendapatan">Zakat Pendapatan</option>
+            <option value="galian">Zakat Galian</option>
+            <option value="rikaz">Zakat Rikaz</option>
+            <option value="ternakan">Zakat Haiwan Ternakan</option>
+        </select>
+
+        <div id="ruangInput"></div>
+
+        <button type="button" class="learning-button" onclick="kiraZakat()">
+            KIRA ZAKAT
+        </button>
+
+        <div id="hasilPengiraan" class="hasil-pengiraan" aria-live="polite">
+            <p>Hasil pengiraan akan dipaparkan di sini.</p>
+        </div>
+
+    </section>
+
+    <section class="info-section">
+        <h2>📌 Perkara yang Perlu Diingat</h2>
+        <ul>
+            <li>Zakat fitrah: sukatan asas ialah 1 gantang Baghdad bersamaan 2.7 kg beras (atau mengikut kadar tunai RM negeri masing-masing).</li>
+            <li>Zakat tanaman: kadar 10% atau 5% bergantung pada sumber pengairan.</li>
+            <li>Zakat emas, perak, mata wang, perniagaan dan pendapatan: kadar 2.5%.</li>
+            <li>Zakat galian: kadar 2.5%, manakala zakat rikaz: kadar 20% atau 1/5.</li>
+            <li>Semak syarat nisab dan haul bagi jenis zakat yang berkenaan sebelum menentukan kewajipan zakat.</li>
+        </ul>
+        <p class="source-note">
+            Nota: Kalkulator ini ialah alat pembelajaran dan rujukan asas. Sila semak portal rasmi e-Zakat negeri anda untuk pengesahan kadar semasa.
+        </p>
+    </section>
+
+    <section class="learning-footer">
+        <h2>Teruskan Pengembaraan! 🌟</h2>
+        <p>Dah faham cara pengiraan? Jom uji pengetahuan melalui aktiviti seterusnya.</p>
+        <a href="homepage.html" class="learning-button">Kembali ke Menu Utama</a>
+    </section>
+
+</main>
+
+<script src="../pengiraan.js"></script>
+</body>
+</html>

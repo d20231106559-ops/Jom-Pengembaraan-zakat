@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misi Kuiz Zakat</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<main class="quiz-container">
+
+    <header class="quiz-header">
+        <a href="homepage.html" class="back-button">← Menu Utama</a>
+        <div class="quiz-tag">🌿 PENGEMBARAAN ZAKAT 🌿</div>
+        <h1>Misi Kuiz Zakat</h1>
+        <p>Uji pengetahuan dan kumpulkan bintang!</p>
+        <button id="audioButton" class="audio-button" onclick="toggleAudio()">
+            🔊 Audio: ON
+        </button>
+    </header>
+
+    <section id="introScreen" class="quiz-panel">
+        <div class="quiz-mascot">🦉</div>
+        <h2>Hai, Pengembara!</h2>
+        <p>
+            Tok Guru Barakah ada 20 soalan untuk kamu.
+            Jawab dengan betul dan kumpulkan sebanyak mungkin bintang!
+        </p>
+
+        <div class="quiz-rules">
+            <div>⭐ 1 jawapan betul = 10 mata</div>
+            <div>🎯 Jumlah soalan = 20</div>
+            <div>💚 Tiada markah ditolak</div>
+        </div>
+
+        <button class="quiz-main-button" onclick="mulaKuiz()">
+            MULA MISI! 🚀
+        </button>
+    </section>
+
+    <section id="gameScreen" class="quiz-panel" hidden>
+
+        <div class="quiz-top-info">
+            <span id="questionNumber">Soalan 1 / 20</span>
+            <span id="scoreDisplay">⭐ 0 mata</span>
+        </div>
+
+        <div class="quiz-progress">
+            <div id="quizProgress"></div>
+        </div>
+
+        <div class="quiz-mascot small-mascot" id="mascot">🦉</div>
+
+        <div class="question-box">
+            <span id="questionCategory">ASAS ZAKAT</span>
+            <h2 id="questionText">Soalan akan dipaparkan di sini.</h2>
+        </div>
+
+        <div id="answerOptions" class="answer-options"></div>
+
+        <div id="feedbackBox" class="feedback-box" hidden></div>
+
+        <button id="nextButton" class="quiz-main-button"
+                onclick="soalanSeterusnya()" hidden>
+            SOALAN SETERUSNYA →
+        </button>
+
+    </section>
+
+    <section id="resultScreen" class="quiz-panel" hidden>
+        <div class="quiz-mascot" id="resultMascot">🏆</div>
+        <h2 id="resultTitle">Misi Selesai!</h2>
+        <p id="resultMessage"></p>
+
+        <div class="result-score">
+            <span>Jumlah Mata</span>
+            <strong id="finalScore">0 / 200</strong>
+        </div>
+
+        <div id="starResult" class="star-result"></div>
+        <p id="correctCount"></p>
+
+        <button class="quiz-main-button" onclick="ulangKuiz()">
+            🔄 MAIN SEMULA
+        </button>
+
+        <a href="homepage.html" class="quiz-home-button">
+            KEMBALI KE MENU UTAMA
+        </a>
+    </section>
+
+    <footer class="quiz-footer">
+        <p>✨ Belajar dengan gembira, beramal dengan ikhlas ✨</p>
+    </footer>
+
+</main>
+
+<script src="../mini-quiz.js"></script>
+</body>
+</html>

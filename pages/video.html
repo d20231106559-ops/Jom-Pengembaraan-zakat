@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Menarik | Pengembaraan Zakat</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<div class="video-container">
+
+    <header class="video-header">
+        <a href="homepage.html" class="video-back">← Kembali ke Homepage</a>
+        <div class="video-heading">
+            <span class="video-tag">✨ RUANG ILMU</span>
+            <h1>🎬 Video Menarik</h1>
+            <p>Jom terokai dunia zakat melalui video yang menarik!</p>
+        </div>
+    </header>
+
+    <section class="video-welcome">
+        <div class="video-welcome-icon">🦉</div>
+        <div>
+            <h2>Selamat Datang ke Pawagam Ilmu!</h2>
+            <p>Pilih video kegemaran anda, tonton dan tambah ilmu tentang zakat.</p>
+        </div>
+    </section>
+
+    <section class="video-content">
+
+        <div class="video-player-section">
+            <div class="video-label">▶ VIDEO PILIHAN</div>
+
+            <div class="video-frame">
+                <iframe
+                    id="videoPlayer"
+                    src="https://www.youtube.com/embed/9uVsjuHV-F8"
+                    title="Video Pembelajaran Zakat"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="video-details">
+                <span id="videoCategory" class="video-category">Pengenalan Zakat</span>
+                <h2 id="videoTitle">Mudahnya Berzakat | Omar & Hana</h2>
+                <p id="videoDescription">
+                    Kenali kepentingan zakat melalui lagu yang menarik dan mudah diingati.
+                </p>
+            </div>
+        </div>
+
+        <div class="video-list-section">
+            <h2>🌟 Koleksi Video</h2>
+            <p class="video-small-text">Pilih video untuk mula menonton.</p>
+
+            <div class="video-filters">
+                <button class="video-filter active" data-filter="semua">Semua</button>
+                <button class="video-filter" data-filter="pengenalan">Pengenalan</button>
+                <button class="video-filter" data-filter="fitrah">Zakat Fitrah</button>
+                <button class="video-filter" data-filter="harta">Zakat Harta</button>
+            </div>
+
+            <div id="videoList" class="video-list"></div>
+        </div>
+
+    </section>
+
+    <section class="video-note">
+        <h2>💡 Apa yang Kita Pelajari?</h2>
+        <p id="videoNote">
+            Zakat merupakan salah satu rukun Islam yang wajib ditunaikan oleh
+            umat Islam yang memenuhi syarat.
+        </p>
+        <div class="video-tip">
+            🌱 <strong>Tip:</strong> Tonton video sehingga selesai dan cuba ingat
+            fakta penting yang disampaikan!
+        </div>
+    </section>
+
+    <footer class="video-footer">
+        <p>Pengembaraan Zakat · Ilmu Membawa Berkat 🌙</p>
+    </footer>
+
+</div>
+
+<script src="../video.js"></script>
+</body>
+</html>

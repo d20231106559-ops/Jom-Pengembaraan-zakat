@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pendaftaran Pemain | Pengembaraan Zakat</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <main class="welcome-container">
+
+        <div class="welcome-box">
+
+            <h1>DAFTAR PENGEMBARA</h1>
+
+            <p class="subtitle">
+                Siapakah yang akan menyertai pengembaraan ini?
+            </p>
+
+<div id="senarai-pemain">
+
+    <input type="text" class="nama-pemain"
+        placeholder="Nama Pemain 1">
+
+    <input type="text" class="nama-pemain"
+        placeholder="Nama Pemain 2">
+
+    <input type="text" class="nama-pemain"
+        placeholder="Nama Pemain 3">
+
+</div>
+
+<button onclick="tambahPemain()">+ TAMBAH PEMAIN</button>
+
+<button onclick="buangPemain()">- BUANG PEMAIN</button>
+
+<p id="jumlah-pemain">Jumlah pemain: 3 orang</p>
+
+<button onclick="daftarPemain()">MULA PERJALANAN</button>
+
+<p id="mesej"></p>
+
+        </div>
+
+    </main>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>

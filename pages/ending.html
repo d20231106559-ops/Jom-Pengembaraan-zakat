@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penamat | Pengembaraan Zakat</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .ending-wrapper {
+            max-width: 780px;
+            margin: 32px auto;
+            padding: 36px 28px;
+            background: linear-gradient(180deg, #fffdf5 0%, #f0fdf4 100%);
+            border: 4px solid #184a31;
+            border-radius: 28px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.14);
+        }
+        .ending-badge {
+            display: inline-block;
+            background: #fef3c7;
+            color: #92400e;
+            border: 2px solid #f59e0b;
+            padding: 6px 18px;
+            border-radius: 999px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+        }
+        .ending-icon {
+            font-size: 4.5rem;
+            margin: 6px 0 10px;
+            animation: floatKaabah 2.6s ease-in-out infinite;
+        }
+        @keyframes floatKaabah {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+        .ending-title {
+            color: #184a31;
+            font-size: 2rem;
+            margin: 0 0 10px;
+        }
+        .ending-subtitle {
+            color: #374151;
+            font-size: 1.05rem;
+            line-height: 1.6;
+            max-width: 600px;
+            margin: 0 auto 26px;
+        }
+        .leaderboard {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin: 20px 0 28px;
+            text-align: left;
+        }
+        .player-result {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            background: #ffffff;
+            border: 2px solid #d1fae5;
+            border-radius: 18px;
+            padding: 16px 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        .player-result.juara {
+            background: linear-gradient(90deg, #fef9c3 0%, #ffffff 100%);
+            border: 3px solid #eab308;
+        }
+        .player-rank {
+            font-size: 1.8rem;
+            min-width: 44px;
+            text-align: center;
+        }
+        .player-info {
+            flex: 1;
+            min-width: 160px;
+        }
+        .player-name {
+            font-size: 1.15rem;
+            font-weight: bold;
+            color: #184a31;
+            margin: 0 0 4px;
+        }
+        .player-pos {
+            font-size: 0.9rem;
+            color: #6b7280;
+            margin: 0;
+        }
+        .player-stats {
+            display: flex;
+            gap: 12px;
+            font-weight: bold;
+            color: #1f2937;
+            font-size: 0.98rem;
+        }
+        .stat-pill {
+            background: #ecfdf5;
+            border: 1px solid #a7f3d0;
+            padding: 6px 12px;
+            border-radius: 999px;
+        }
+        .ending-actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 22px;
+        }
+        .btn-ending {
+            padding: 12px 26px;
+            border-radius: 999px;
+            border: none;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.15s, opacity 0.15s;
+        }
+        .btn-ending:hover {
+            transform: scale(1.04);
+            opacity: 0.95;
+        }
+        .btn-main {
+            background: #184a31;
+            color: #ffffff;
+        }
+        .btn-audio {
+            background: #9a6700;
+            color: #ffffff;
+        }
+        .btn-home {
+            background: #e5e7eb;
+            color: #1f2937;
+        }
+        .closing-note {
+            margin-top: 24px;
+            padding: 14px 18px;
+            background: rgba(24, 74, 49, 0.06);
+            border-radius: 14px;
+            font-size: 0.92rem;
+            color: #374151;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+<div class="ending-wrapper">
+    <span class="ending-badge">DESTINASI AKHIR · BATU 29</span>
+    <div class="ending-icon">🕋✨</div>
+
+    <h1 class="ending-title">Alhamdulillah!</h1>
+    <p class="ending-subtitle">
+        Tahniah! Kamu telah berjaya menamatkan perjalanan dari <strong>Tadika</strong>,
+        <strong>Sekolah</strong>, <strong>Universiti</strong> hingga ke <strong>Tempat Kerja</strong>
+        serta menewaskan sifat <strong>Si Bakhil</strong>. Semoga ilmu zakat ini membawa keberkatan!
+    </p>
+
+    <h2 style="color:#184a31; margin-bottom:8px;">🏆 Keputusan Akhir Pengembara</h2>
+    <div id="leaderboard" class="leaderboard"></div>
+
+    <div class="ending-actions">
+        <button type="button" class="btn-ending btn-audio" onclick="bacaUcapanTamat()">
+            🔊 Dengar Ucapan Tahniah
+        </button>
+        <button type="button" class="btn-ending btn-main" onclick="mainSemula()">
+            🔄 Main Semula (Reset)
+        </button>
+        <button type="button" class="btn-ending btn-home" onclick="window.location.href='homepage.html'">
+            🏠 Ke Homepage
+        </button>
+    </div>
+
+    <div class="closing-note">
+        🌙 <strong>“Tunaikanlah zakat, sucikanlah harta dan jiwa.”</strong><br>
+        Terima kasih kerana bermain <em>Pengembaraan Zakat</em>.
+    </div>
+</div>
+
+<script>
+    // ==========================================
+    // AUDIO PENAMAT (FAIL MP3 SEBENAR)
+    // ==========================================
+    const ENDING_AUDIO = {
+        bgm:     "../audio/quizislamic.mp3",
+        win:     "../audio/winsound.mp3",
+        tahniah: "../audio/ucapantahniah.mp3"
+    };
+
+    let bgmEnding = null;
+    let audioTahniah = null;
+    let suaraSudahMain = false;
+
+    function mainkanAudioEnding(paksaMain = false) {
+        // 1. Muzik latar perlahan (sayup-sayup)
+        if (!bgmEnding) {
+            bgmEnding = new Audio(ENDING_AUDIO.bgm);
+            bgmEnding.loop = true;
+            bgmEnding.volume = 0.12;
+        }
+        bgmEnding.play().catch(() => {});
+
+        // 2. Bunyi winsound diikuti ucapantahniah
+        if (!suaraSudahMain || paksaMain) {
+            if (audioTahniah) {
+                audioTahniah.pause();
+                audioTahniah.currentTime = 0;
+            }
+            const win = new Audio(ENDING_AUDIO.win);
+            win.volume = 0.8;
+            win.play().then(() => {
+                suaraSudahMain = true;
+                setTimeout(() => {
+                    audioTahniah = new Audio(ENDING_AUDIO.tahniah);
+                    audioTahniah.volume = 1.0;
+                    audioTahniah.play().catch(() => {});
+                }, 600);
+            }).catch(() => {
+                // Jika browser sekat autoplay, tunggu klik skrin atau tekan butang
+                document.addEventListener("click", () => mainkanAudioEnding(false), { once: true });
+            });
+        }
+    }
+
+    // Disambungkan ke butang "🔊 Dengar Ucapan Tahniah"
+    function bacaUcapanTamat() {
+        mainkanAudioEnding(true);
+    }
+
+    // ==========================================
+    // PAPARAN KEPUTUSAN & STATUS UMRAH
+    // ==========================================
+    const SASARAN_UMRAH = 8000;
+    const kemajuan = JSON.parse(localStorage.getItem("kemajuanPemain") || "[]");
+    const leaderboardEl = document.getElementById("leaderboard");
+
+    const tersusun = [...kemajuan].sort((a, b) => {
+        if ((b.kedudukan || 0) !== (a.kedudukan || 0)) return (b.kedudukan || 0) - (a.kedudukan || 0);
+        if ((b.mata || 0) !== (a.mata || 0)) return (b.mata || 0) - (a.mata || 0);
+        return (b.wang || 0) - (a.wang || 0);
+    });
+
+    if (tersusun.length === 0) {
+        leaderboardEl.innerHTML = "<p style='text-align:center; color:#6b7280;'>Tiada rekod pemain dijumpai.</p>";
+    } else {
+        const pingat = ["🥇", "🥈", "🥉"];
+        tersusun.forEach((p, idx) => {
+            const wang = Number(p.wang || 0);
+            const baki = Math.max(0, SASARAN_UMRAH - wang);
+
+            let statusHtml = "";
+            if (wang >= SASARAN_UMRAH) {
+                statusHtml = `
+                    <div style="width:100%; margin-top:8px; padding:10px 14px; background:#e6f4ea; border:1.5px solid #2e7d32; border-radius:12px; color:#1b5e20; font-size:0.95rem;">
+                        <strong>🎉 Tahniah! Anda Layak Menunaikan Umrah!</strong><br>
+                        Alhamdulillah, simpanan anda (<strong>RM${wang}</strong>) melepasi sasaran pakej Umrah RM${SASARAN_UMRAH}. Semoga mendapat Umrah yang mabrur!
+                    </div>
+                `;
+            } else if (wang >= 6500) {
+                statusHtml = `
+                    <div style="width:100%; margin-top:8px; padding:10px 14px; background:#fff8e1; border:1.5px solid #f59e0b; border-radius:12px; color:#92400e; font-size:0.95rem;">
+                        <strong>✨ Tahniah Anda Tamat! Hampir Layak ke Tanah Suci!</strong><br>
+                        Anda kekurangan <strong>RM${baki}</strong> lagi untuk mencapai sasaran RM${SASARAN_UMRAH}. Teruskan menimba ilmu zakat dan cuba lagi!
+                    </div>
+                `;
+            } else {
+                statusHtml = `
+                    <div style="width:100%; margin-top:8px; padding:10px 14px; background:#fce8e6; border:1.5px solid #c62828; border-radius:12px; color:#8e0000; font-size:0.95rem;">
+                        <strong>💪 Tahniah Berjaya Tamat Pengembaraan!</strong><br>
+                        Anda masih memerlukan <strong>RM${baki}</strong> lagi untuk menunaikan Umrah (RM${SASARAN_UMRAH}). Jangan putus asa, jom main semula!
+                    </div>
+                `;
+            }
+
+            const kad = document.createElement("div");
+            kad.className = "player-result" + (idx === 0 ? " juara" : "");
+            kad.innerHTML = `
+                <div class="player-rank">${pingat[idx] || "🏅"}</div>
+                <div class="player-info">
+                    <p class="player-name">${p.nama} ${idx === 0 ? "· Juara!" : ""}</p>
+                    <p class="player-pos">📍 Petak ${p.kedudukan || 0} / 29</p>
+                </div>
+                <div class="player-stats">
+                    <span class="stat-pill">⭐ ${p.mata || 0} mata</span>
+                    <span class="stat-pill">💰 RM${wang}</span>
+                </div>
+                ${statusHtml}
+            `;
+            leaderboardEl.appendChild(kad);
+        });
+    }
+
+    // Konfeti kemenangan
+    function lepaskanKonfeti() {
+        const warna = ["#FFD700", "#2ecc71", "#3498db", "#f59e0b", "#10b981"];
+        for (let i = 0; i < 60; i++) {
+            const k = document.createElement("div");
+            k.style.position = "fixed";
+            k.style.width = (Math.random() * 10 + 6) + "px";
+            k.style.height = (Math.random() * 10 + 6) + "px";
+            k.style.background = warna[Math.floor(Math.random() * warna.length)];
+            k.style.left = (Math.random() * 100) + "vw";
+            k.style.top = "-15px";
+            k.style.borderRadius = Math.random() > 0.5 ? "50%" : "2px";
+            k.style.zIndex = "9999";
+            k.style.pointerEvents = "none";
+            k.style.transition = `transform ${Math.random() * 2 + 1.8}s linear, opacity 3s ease-out`;
+            document.body.appendChild(k);
+            setTimeout(() => {
+                k.style.transform = `translateY(105vh) rotate(${Math.random() * 720}deg)`;
+                k.style.opacity = "0";
+            }, 40);
+            setTimeout(() => k.remove(), 3800);
+        }
+    }
+
+    // Reset semua data untuk permainan baharu
+    function mainSemula() {
+        const pasti = confirm("Mulakan permainan baharu? Semua rekod pemain semasa akan dipadam.");
+        if (!pasti) return;
+        localStorage.removeItem("senaraiPemain");
+        localStorage.removeItem("kemajuanPemain");
+        localStorage.removeItem("giliranPemain");
+        localStorage.removeItem("sejarahPengembaraan");
+        localStorage.removeItem("kodPetakSemasa");
+        window.location.href = "register.html";
+    }
+
+    // Lancarkan konfeti & cuba mainkan audio sebaik halaman dibuka
+    window.addEventListener("load", () => {
+        lepaskanKonfeti();
+        mainkanAudioEnding(false);
+    });
+</script>
+
+</body>
+</html>
