@@ -3,7 +3,7 @@
    TEMA: PETA PENGEMBARAAN (PERKAMEN, KAYU, EMAS & MERIAH)
    ========================================================= */
 
-   @import url('https://fonts.googleapis.com/css2?family=Itim&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
    /* 1. RESET ASAS */
 *,
@@ -53,7 +53,8 @@
 
     /* Tipografi */
     --fon-tajuk: Georgia, "Times New Roman", serif;
-    --fon-isi: 'Itim', cursive, sans-serif;
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
 
     /* Radius & Bayang */
     --radius-sm: 12px;
